@@ -37,9 +37,8 @@ U.S. pet owners in cold-winter homes, with a cat or small dog that gets chilly (
 | Product | Price | The 1 thing to say about it |
 |---|---|---|
 | Amvyra Auto Shut-Off Pet Heating Pad | $64.99 | Nine heat levels and a timer (2, 4, 8 or 12 h) that turns it off on its own |
-| Faux Fur Pad Cover (grey or brown) | listed $25.00, free gift | Zips on, makes it softer, machine washable |
+| Faux Fur Pad Cover (grey or brown) | listed $25.00, one free with every pad | Zips on, makes it softer, machine washable |
 | Pet Grooming and Massage Glove | listed $12.99, free with 2+ pads | Lifts loose fur while it massages |
-| Obstacle-Dodging Pet Ball | listed $12.99, free gift | Rolls on its own, three speeds |
 
 ## Selling points (in their order on the home page)
 1. Turns itself off (timer: 2, 4, 8 or 12 hours)

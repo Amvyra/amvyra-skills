@@ -26,9 +26,8 @@ Notes for Claude about this project. Read at the start of every session.
 - **Free gifts with purchase** (active, product type "Free Gift Items"):
   - Faux Fur Pad Cover (Grey or Brown), listed at $25.00. Zips onto the heating pad.
   - Pet Grooming and Massage Glove, listed at $12.99.
-  - Obstacle-Dodging Pet Ball, listed at $12.99.
 - Cat Nail Clipper ($12.99) was archived on Nov 30 (Black Friday is over). All Black Friday discounts and the FAQ's Black Friday section were deleted on Nov 30.
-- Free gift rule confirmed by the owner (Nov 30): the grooming glove is free with two or more pads.
+- Free gift rules confirmed by the owner (Nov 30): one fur cover free with every pad; the grooming glove is free with two or more pads. The Obstacle-Dodging Pet Ball was archived on Nov 30 and is in no offer. Pumper offer text (subtitles, % badges) lives in the Pumper app only; Shopify can't reach it, so the owner edits it there.
 - **Drafts (not visible yet):** USB Heated Pet Bed ($69.99), Cat Teaser Wand, Paw & Nose Balm.
 - **Archived:** older non-pet products from before the store focused on pets, and an older 3-setting heating pad. Ignore these unless asked.
 
@@ -53,7 +52,7 @@ Notes for Claude about this project. Read at the start of every session.
 - Known gap: the "Shop now" button links to `#shop`, but no element has that ID yet.
 
 ## Owner's dashboard (Nov 25)
-- Private Claude dashboard: https://claude.ai/artifact/E2TwKqsVSfToGva1brDQeu ("Amvyra dashboard", Data type). Live from Shopify: password status, orders and sales, active products, discounts, theme. Also the Black Friday checklist (store steps tick themselves, the rest are ticked by the owner), recent Claude chats (Claude Code Remote connector), skills by plugin, and private notes.
+- Private Claude dashboard: https://claude.ai/artifact/E2TwKqsVSfToGva1brDQeu ("Amvyra dashboard", Data type). Live from Shopify: password status, orders and sales, active products, discounts, theme. The Black Friday checklist and countdown were removed on Nov 30. Also recent Claude chats (Claude Code Remote connector), skills by plugin, and private notes.
 - The owner asks Claude to change it any time: read the page file first, then edit through the artifact's data (ArtifactData), not this repo. Update the skills cards when plugins change.
 
 ## Skills organization (Nov 23)
