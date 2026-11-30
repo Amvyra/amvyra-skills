@@ -12,7 +12,7 @@ Notes for Claude about this project. Read at the start of every session.
 - This GitHub repo is only a **practice/test site** for learning Claude Code and GitHub. It is not the real store.
 - Status (Nov 2026): not launched yet. Visitors see a password-protected "Opening soon" page.
 - Live theme: "Amvyra redesign (Nov 22)" (published by the owner on Nov 22). Concept "Frost outside, ember inside": midnight/paper surfaces, logo red-to-orange gradient, Fraunces + Figtree, new sections `amv-hero`, `amv-split`, `amv-spotlight` (with crop-top setting), `amv-heat-dial` (with tip box), plus product-page tools `amv-fit` (size check, in/cm) and `amv-run-cost` (running cost, U.S./Europe), styles in `assets/amvyra-redesign.css`, rules in the theme's `DESIGN.md`. Created by Claude.
-- Update (Nov 30): the live theme is now "Amvyra round 4 preview", white everywhere (`assets/amvyra-cleanup.css`, loaded last). The theme's `DESIGN.md` still describes the dark look. Brand facts for posts and pages are in `BRAND-KIT.md`.
+- Update (Nov 30): the live theme is now "Amvyra Main" (was "Amvyra round 4 preview"), white everywhere (`assets/amvyra-cleanup.css`, loaded last). The theme's `DESIGN.md` still describes the dark look. Brand facts for posts and pages are in `BRAND-KIT.md`.
 - Unpublished, kept for rollback: "Amvyra main 2.0" (previous live) and "Amvyra main backup".
 - Theme design polish lives in `assets/amvyra-polish.css` (loaded after `base.css` in `layout/theme.liquid`).
 - Shipping: free on every order in the US ("Free shipping on every pad" across the site and the Shipping Policy page). Optional "Package protection" ($4.99) is offered at checkout on purpose; leave it.
@@ -27,7 +27,8 @@ Notes for Claude about this project. Read at the start of every session.
   - Faux Fur Pad Cover (Grey or Brown), listed at $25.00. Zips onto the heating pad.
   - Pet Grooming and Massage Glove, listed at $12.99.
   - Obstacle-Dodging Pet Ball, listed at $12.99.
-- Cat Nail Clipper ($12.99) was made Active on Nov 23 as a Black Friday free gift.
+- Cat Nail Clipper ($12.99) was archived on Nov 30 (Black Friday is over). All Black Friday discounts and the FAQ's Black Friday section were deleted on Nov 30.
+- Free gift rule confirmed by the owner (Nov 30): the grooming glove is free with two or more pads.
 - **Drafts (not visible yet):** USB Heated Pet Bed ($69.99), Cat Teaser Wand, Paw & Nose Balm.
 - **Archived:** older non-pet products from before the store focused on pets, and an older 3-setting heating pad. Ignore these unless asked.
 

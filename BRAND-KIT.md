@@ -38,8 +38,7 @@ U.S. pet owners in cold-winter homes, with a cat or small dog that gets chilly (
 |---|---|---|
 | Amvyra Auto Shut-Off Pet Heating Pad | $64.99 | Nine heat levels and a timer (2, 4, 8 or 12 h) that turns it off on its own |
 | Faux Fur Pad Cover (grey or brown) | listed $25.00, free gift | Zips on, makes it softer, machine washable |
-| Pet Grooming and Massage Glove | listed $12.99, free gift | Lifts loose fur while it massages |
-| Cat Nail Clipper | listed $12.99, free gift | Guard helps stop over-cutting |
+| Pet Grooming and Massage Glove | listed $12.99, free with 2+ pads | Lifts loose fur while it massages |
 | Obstacle-Dodging Pet Ball | listed $12.99, free gift | Rolls on its own, three speeds |
 
 ## Selling points (in their order on the home page)
@@ -57,7 +56,7 @@ Also: The Warm Spot Guarantee, 30 days to change your mind.
 - Safety lines come from the product page: use it flat, keep it dry, no blankets on top, low heat for long stretches, high heat only when someone is home.
 - Red + orange appear in every post or page. Gradient text only on 1–3 big words.
 - Never invent reviews, numbers, vet claims or discounts.
-- Black Friday deal (Nov 27–30, 11:59 pm ET): $10 off one pad, 20% off 2, 25% off 3, applied automatically. Remove from posts after it ends.
+- No Black Friday wording any more (sale ended and was removed Nov 30).
 
 ## Where sources disagree (needs the owner's call)
 - The theme's `DESIGN.md` describes a dark "midnight" look; the live site is now white everywhere (`amvyra-cleanup.css`). This kit follows the live site.
