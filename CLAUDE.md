@@ -12,6 +12,7 @@ Notes for Claude about this project. Read at the start of every session.
 - This GitHub repo is only a **practice/test site** for learning Claude Code and GitHub. It is not the real store.
 - Status (Nov 2026): not launched yet. Visitors see a password-protected "Opening soon" page.
 - Live theme: "Amvyra redesign (Nov 22)" (published by the owner on Nov 22). Concept "Frost outside, ember inside": midnight/paper surfaces, logo red-to-orange gradient, Fraunces + Figtree, new sections `amv-hero`, `amv-split`, `amv-spotlight` (with crop-top setting), `amv-heat-dial` (with tip box), plus product-page tools `amv-fit` (size check, in/cm) and `amv-run-cost` (running cost, U.S./Europe), styles in `assets/amvyra-redesign.css`, rules in the theme's `DESIGN.md`. Created by Claude.
+- Update (Nov 30): the live theme is now "Amvyra round 4 preview", white everywhere (`assets/amvyra-cleanup.css`, loaded last). The theme's `DESIGN.md` still describes the dark look. Brand facts for posts and pages are in `BRAND-KIT.md`.
 - Unpublished, kept for rollback: "Amvyra main 2.0" (previous live) and "Amvyra main backup".
 - Theme design polish lives in `assets/amvyra-polish.css` (loaded after `base.css` in `layout/theme.liquid`).
 - Shipping: free on every order in the US ("Free shipping on every pad" across the site and the Shipping Policy page). Optional "Package protection" ($4.99) is offered at checkout on purpose; leave it.
