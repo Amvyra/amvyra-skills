@@ -61,4 +61,4 @@ Also: The Warm Spot Guarantee, 30 days to change your mind.
 
 ## Where sources disagree (needs the owner's call)
 - The theme's `DESIGN.md` describes a dark "midnight" look; the live site is now white everywhere (`amvyra-cleanup.css`). This kit follows the live site.
-- The product page template still has old text that contradicts the product: "Three heat settings" (it has nine), "45×45cm and 50×70cm" (only 45×45), "No cover to take off and wash" (there is a washable cover), and a tip to "lay a blanket or towel over the pad" (the product says no blankets on top).
+- The default product template (`templates/product.json`, used by the 4 free gifts) still holds old heating-pad text: "Three heat settings", "50×70cm", "No cover to take off and wash", and a tip to lay a blanket over the pad. Those sections are hidden, so shoppers don't see them, but don't copy from them. The heating pad's own page (`product.cat-dog-heating-mat.json`) is correct.
