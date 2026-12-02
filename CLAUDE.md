@@ -2,6 +2,11 @@
 
 Notes for Claude about this project. Read at the start of every session.
 
+## This repo (amvyra-skills)
+- This repo is the home for all the owner's Claude skills and plugins for the Amvyra store.
+- New skills go in `plugins/`, as their own plugin or inside the matching plugin, and get listed in `.claude-plugin/marketplace.json`.
+- Store theme files never go in this repo.
+
 ## About the business
 - **Amvyra** sells heating pads for pets (dogs and cats).
 - Key selling points: auto shut-off, 9 heat levels, free shipping, pet-safe gentle heat, soft easy-to-clean covers.
