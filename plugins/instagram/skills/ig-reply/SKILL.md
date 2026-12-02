@@ -57,6 +57,24 @@ every QUESTION that qualifies and hand it to `/ig-reel` as formula #16.
   and it is an offer of help, not a pitch. The public answer is what makes the
   next person DM you.
 
+## Link in bio (Amvyra)
+
+Amvyra sends people to the link in its Instagram bio. Links in comments
+cannot be tapped, so the bio is the door.
+
+- **Answer first, then the door.** Give the real answer in the reply, then end
+  with a short pointer to the link in bio.
+- **Always add it** when the comment sounds like buying: price, where to get
+  it, shipping, sizes, "I need this", "my cat would love this", or a LEAD.
+- **Skip it** on SUPPORT comments ("so cute", emojis, tags) and on critics.
+  If every reply says "link in bio", the thread reads like a bot.
+- **Vary the wording** so no two replies in a row match: "Link's in our bio",
+  "Tap the link in our bio", "It's through the link in our bio".
+- **Never invent facts.** Price, gifts, shipping and delivery times come from
+  the store. If you don't know, say less.
+- **Old "comment WARM" posts:** anyone who comments WARM gets a warm thank-you
+  and the link in bio, not a promise to DM them.
+
 ## Keyword comments
 
 If the post used a keyword ask, those comments are the whole point of the post.
