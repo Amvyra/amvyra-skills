@@ -2,6 +2,11 @@
 
 Notes for Claude about this project. Read at the start of every session.
 
+## This repo (amvyra-skills)
+- This repo is the home for all the owner's Claude skills and plugins for the Amvyra store.
+- New skills go in `plugins/`, as their own plugin or inside the matching plugin, and get listed in `.claude-plugin/marketplace.json`.
+- Store theme files never go in this repo.
+
 ## About the business
 - **Amvyra** sells heating pads for pets (dogs and cats).
 - Key selling points: auto shut-off, 9 heat levels, free shipping, pet-safe gentle heat, soft easy-to-clean covers.
@@ -9,7 +14,7 @@ Notes for Claude about this project. Read at the start of every session.
 
 ## The real store (Shopify)
 - The real store is **amvyra.com**, built on **Shopify** (Basic plan, prices in USD).
-- This GitHub repo is only a **practice/test site** for learning Claude Code and GitHub. It is not the real store.
+- This GitHub repo (amvyra-skills) is the home for the owner's Claude skills and plugins. It is not the real store.
 - Status (Nov 2026): not launched yet. Visitors see a password-protected "Opening soon" page.
 - Live theme: "Amvyra redesign (Nov 22)" (published by the owner on Nov 22). Concept "Frost outside, ember inside": midnight/paper surfaces, logo red-to-orange gradient, Fraunces + Figtree, new sections `amv-hero`, `amv-split`, `amv-spotlight` (with crop-top setting), `amv-heat-dial` (with tip box), plus product-page tools `amv-fit` (size check, in/cm) and `amv-run-cost` (running cost, U.S./Europe), styles in `assets/amvyra-redesign.css`, rules in the theme's `DESIGN.md`. Created by Claude.
 - Update (Nov 30): the live theme is now "Amvyra Main" (was "Amvyra round 4 preview"), white everywhere (`assets/amvyra-cleanup.css`, loaded last). The theme's `DESIGN.md` still describes the dark look. Brand facts for posts and pages are in `BRAND-KIT.md`.
@@ -45,8 +50,9 @@ Notes for Claude about this project. Read at the start of every session.
 - Fonts: **Fraunces** for headings and the logo, **Inter** for body text (Google Fonts).
 - Rounded shapes: pill buttons, cards with rounded corners and a soft orange glow shadow.
 
-## The site
-- Single static page: `index.html` with all CSS inline in a `<style>` tag. No build step, no frameworks.
+## Old practice page
+- `index.html` is an old practice page from learning GitHub. It is not part of the store.
+- It is a single static page with all CSS inline in a `<style>` tag. No build step, no frameworks.
 - Current sections, top to bottom: header (logo), hero with "Shop now" button, footer.
 - A "3 reasons to choose Amvyra" cards section was tried and removed on purpose. Don't add it back unless asked.
 - Known gap: the "Shop now" button links to `#shop`, but no element has that ID yet.

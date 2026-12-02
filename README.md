@@ -1,1 +1,1 @@
-# first-test-learning-site
+# amvyra-skills
