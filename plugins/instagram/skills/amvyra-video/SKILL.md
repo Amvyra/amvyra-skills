@@ -66,6 +66,7 @@ Go in order, one step at a time. Wait for the owner's OK at each step.
 - Instagram ending: "🔗 Link in bio! Tap our profile, then tap the link to get yours."
 - Facebook ending: "Get yours 👉 amvyra.com".
 - Location New York, AI label on, one new ManyChat robot per reel.
+- Keep Instagram captions very short: one line with a question, the link in bio line, about 5 hashtags.
 
 ## Lessons log
 
