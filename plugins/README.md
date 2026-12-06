@@ -38,6 +38,7 @@ Sections 1–2 are the `website-design` plugin, 3 is `website-checks`, 4–6 are
 | ig-story | Plans the day's stories and which stickers to use |
 | ig-caption | Writes the caption and picks the hashtags |
 | ig-human | Makes any text sound like a person wrote it, not AI |
+| amvyra-video | How we make Amvyra pad reels with Higgsfield: plan, stills, clips, edit, captions, lessons log |
 
 ## 5. Instagram: grow and talk to people
 | Skill | What it does |
