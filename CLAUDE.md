@@ -15,7 +15,7 @@ Notes for Claude about this project. Read at the start of every session.
 ## The real store (Shopify)
 - The real store is **amvyra.com**, built on **Shopify** (Basic plan, prices in USD).
 - This GitHub repo (amvyra-skills) is the home for the owner's Claude skills and plugins. It is not the real store.
-- Status (Nov 2026): not launched yet. Visitors see a password-protected "Opening soon" page.
+- Status: launched and live (owner confirmed Dec 6, 2026). The old password-protected "Opening soon" page is no longer the state of the store.
 - Live theme: "Amvyra redesign (Nov 22)" (published by the owner on Nov 22). Concept "Frost outside, ember inside": midnight/paper surfaces, logo red-to-orange gradient, Fraunces + Figtree, new sections `amv-hero`, `amv-split`, `amv-spotlight` (with crop-top setting), `amv-heat-dial` (with tip box), plus product-page tools `amv-fit` (size check, in/cm) and `amv-run-cost` (running cost, U.S./Europe), styles in `assets/amvyra-redesign.css`, rules in the theme's `DESIGN.md`. Created by Claude.
 - Update (Nov 30): the live theme is now "Amvyra Main" (was "Amvyra round 4 preview"), white everywhere (`assets/amvyra-cleanup.css`, loaded last). The theme's `DESIGN.md` still describes the dark look. Brand facts for posts and pages are in `BRAND-KIT.md`.
 - Unpublished, kept for rollback: "Amvyra main 2.0" (previous live) and "Amvyra main backup".
