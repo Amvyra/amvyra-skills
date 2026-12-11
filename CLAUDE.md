@@ -21,12 +21,13 @@ Notes for Claude about this project. Read at the start of every session.
 - Unpublished, kept for rollback: "Amvyra main 2.0" (previous live) and "Amvyra main backup".
 - Theme design polish lives in `assets/amvyra-polish.css` (loaded after `base.css` in `layout/theme.liquid`).
 - Shipping: free on every order in the US ("Free shipping on every pad" across the site and the Shipping Policy page). Optional "Package protection" ($4.99) is offered at checkout on purpose; leave it.
-- Delivery: 10 to 16 days from order (ships in 1–3 days), U.S. only. Email replies: within 24–48 hours. Main menu: Home page, Shop the pad, Contact, Track Your Order, FAQ. FAQ and Shipping Policy pages match this (updated Nov 22).
+- Delivery: 10 to 16 days from order (ships in 1–3 days), U.S. only. Email replies: within 24–48 hours. Main menu: Home page, Shop the tote (was Shop the pad until Dec 11), Contact, Track Your Order, FAQ. FAQ and Shipping Policy pages match this (updated Nov 22).
 - Reviews: Judge.me. Offers/bundles: Pumper Bundles (colors set in the app; the redesign overrides the selected-offer outline and the review button in theme CSS).
 - Shopify blocks deleting themes, and publishing themes Claude didn't create, through the connection; the owner does those in admin.
 - Changes to the real store go through the Shopify connection, not this repo. Always ask before changing anything in the store.
 
 ### Products
+- **Update (Dec 11, 2026): the store is tote-only.** The owner said "we are going in a different path now". The only active product is the Amvyra Foldable Keychain Tote Bag ($27.99, 6 colors, handle `amvyra-foldable-keychain-tote-bag-1`). The heating pad, both free gifts and all 3 drafts were archived (not deleted). The live theme is "Amvyra Reel Ready (Dec 11)" (tote-first, no pad anywhere; rules in its `DESIGN.md`), published by the owner. "Amvyra Main" (pad theme) is now unpublished. Main menu: Home page, Shop the tote, Contact, Track Your Order, FAQ. The notes below about the pad are history.
 - **Main product:** Amvyra Auto Shut-Off Pet Heating Pad (Grey), **$64.99**. For cats and small dogs: 9 heat levels, timer that switches it off on its own, wipe-clean surface, chew-resistant cord.
 - **Free gifts with purchase** (active, product type "Free Gift Items"):
   - Faux Fur Pad Cover (Grey or Brown), listed at $25.00. Zips onto the heating pad.
