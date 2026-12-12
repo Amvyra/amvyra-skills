@@ -28,6 +28,7 @@ Notes for Claude about this project. Read at the start of every session.
 
 ### Products
 - **Update (Dec 11, 2026): the store is tote-only.** The owner said "we are going in a different path now". The only active product is the Amvyra Foldable Keychain Tote Bag ($27.99, 6 colors, handle `amvyra-foldable-keychain-tote-bag-1`). The heating pad, both free gifts and all 3 drafts were archived (not deleted). The live theme is "Amvyra Reel Ready (Dec 11)" (tote-first, no pad anywhere; rules in its `DESIGN.md`), published by the owner. "Amvyra Main" (pad theme) is now unpublished. Main menu: Home page, Shop the tote, Contact, Track Your Order, FAQ. The notes below about the pad are history.
+- Dec 12: added a slimmer header on scroll and a sticky add-to-cart bar that shows the picked color's photo. Edits to the live theme save as a version that only goes live after publishing, and publishing needs the owner's yes each time. Each tote color must stay linked to its own photo (variant image); deleting a linked photo blanks the color circles.
 - **Main product:** Amvyra Auto Shut-Off Pet Heating Pad (Grey), **$64.99**. For cats and small dogs: 9 heat levels, timer that switches it off on its own, wipe-clean surface, chew-resistant cord.
 - **Free gifts with purchase** (active, product type "Free Gift Items"):
   - Faux Fur Pad Cover (Grey or Brown), listed at $25.00. Zips onto the heating pad.
